@@ -1,0 +1,382 @@
+<?php include 'partials/main.php'; ?>
+
+<?= $this->include('partials/title-meta') ?>
+
+<?= $this->include('partials/head-css') ?>
+
+<body>
+	<div class="main-page-wrapper">
+		<!-- ===================================================
+			Loading Transition
+		==================================================== -->
+		<?php include 'partials/preloader.php'; ?>
+		
+		<!-- 
+		=============================================
+			Theme Main Menu
+		============================================== 
+		-->
+		<header class="theme-main-menu menu-style-four gap-one bottom-border menu-overlay sticky-menu">
+			<div class="inner-content">
+				<div class="top-header position-relative">
+					<div class="d-flex align-items-center justify-content-between">
+						<div class="logo order-lg-0">
+							<a href="index" class="d-flex align-items-center">
+								<img src="assets/images/logo/logo_10.svg" alt="">
+							</a>
+						</div>
+						<!-- logo -->
+						<div class="right-widget ms-auto ms-lg-0 me-3 me-lg-0 order-lg-3">
+							<ul class="d-flex align-items-center style-none">
+								<li class="d-flex align-items-center me-lg-4 me-3">
+                                    <img src="assets/images/icon/icon_28.svg" alt="" class="icon me-2"> 
+                                    <a href="login" class="fw-500">Login</a>
+                                </li>
+								<li class="d-none d-md-block">
+                                    <a href="signup" class="fw-500 signup-btn-one version-three">Signup</a>
+                                </li>
+								<li class="ms-lg-4 ms-md-3">
+									<div class="cart-group-wrapper">
+										<button class="dropdown-toggle cart-icon version-three d-flex align-items-center justify-content-center rounded-circle" type="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
+											<img src="assets/images/icon/icon_43.svg" alt="" class="icon">
+										</button>
+										<div class="dropdown-menu dropdown-menu-end">
+											<ul class="style-none cart-product-list">
+												<li class="d-flex align-items-center selected-item">
+													<a href="#" class="item-img d-flex align-items-center justify-content-center">
+														<img src="assets/images/shop/img_13.jpg" alt="">
+													</a>
+													<div class="item-info">
+														<a href="shop-details" class="name">Milk and honey</a>
+														<div class="price">$38.00 <span class="quantity">x 1</span> <a href="#" class="delete-item tran3s" title="Delete Item"><i class="fa-solid fa-delete-left"></i></a></div>
+													</div> <!-- /.item-info -->
+												</li> <!-- /.selected-item -->
+												<li class="d-flex align-items-center selected-item">
+													<a href="#" class="item-img d-flex align-items-center justify-content-center">
+														<img src="assets/images/shop/img_14.jpg" alt="">
+													</a>
+													<div class="item-info">
+														<a href="shop-details" class="name">Legendary Movies</a>
+														<div class="price">$125.00 <span class="quantity">x 1</span> <a href="#" class="delete-item tran3s" title="Delete Item"><i class="fa-solid fa-delete-left"></i></a></div>
+													</div> <!-- /.item-info -->
+												</li> <!-- /.selected-item -->
+											</ul> <!-- /.cart-product-list -->
+											<div class="subtotal d-flex justify-content-between align-items-center">
+												<div class="title">Subtotal</div>
+												<div class="total-price">$163.00</div>
+											</div>
+											<ul class="style-none button-group">
+												<li><a href="cart" class="view-cart">View Cart</a></li>
+												<li><a href="checkout" class="checkout">Checkout</a></li>
+											</ul>
+										</div>
+									</div>
+									<!-- /.cart-group-wrapper -->
+								</li>
+							</ul>
+						</div>
+						<nav class="navbar navbar-expand-lg p0 order-lg-2 ms-lg-5">
+							<button class="navbar-toggler d-block d-lg-none" type="button" data-bs-toggle="collapse"
+								data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+								aria-label="Toggle navigation">
+								<span></span>
+							</button>
+							<div class="collapse navbar-collapse" id="navbarNav">
+								<ul class="navbar-nav align-items-lg-center">
+									<li class="d-block d-lg-none"><div class="logo"><a href="index" class="d-block"><img src="assets/images/logo/logo_10.svg" alt=""></a></div></li>
+									<li class="nav-item dropdown mega-dropdown">
+										<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+											data-bs-auto-close="outside" aria-expanded="false">Home
+										</a>
+										<ul class="dropdown-menu">
+											<li class="pe-3 ps-3">
+												<div class="row gx-3">
+													<div class="col-lg-3">
+														<a href="index" class="home-item w-100">
+															<div class="img-item"><img src="assets/images/menu/home01.jpg" alt="" class="w-100"></div>
+															<span>Sound AI</span>
+														</a>
+													</div>
+													<div class="col-lg-3">
+														<a href="index-2" class="home-item w-100">
+															<div class="img-item"><img src="assets/images/menu/home02.jpg" alt="" class="w-100"></div>
+															<span>Text Generator</span>
+														</a>
+													</div>
+													<div class="col-lg-3">
+														<a href="index-3" class="home-item w-100">
+															<div class="img-item"><img src="assets/images/menu/home03.jpg" alt="" class="w-100"></div>
+															<span>Chatbot AI</span>
+														</a>
+													</div>
+													<div class="col-lg-3">
+														<a href="index-4" class="home-item w-100">
+															<div class="img-item"><img src="assets/images/menu/home04.jpg" alt="" class="w-100"></div>
+															<span>Video AI</span>
+														</a>
+													</div>
+													<div class="col-lg-3">
+														<a href="index-5" class="home-item w-100">
+															<div class="img-item"><img src="assets/images/menu/home05.jpg" alt="" class="w-100"></div>
+															<span>Image AI</span>
+														</a>
+													</div>
+													<div class="col-lg-3">
+														<a href="index-6" class="home-item w-100">
+															<div class="img-item"><img src="assets/images/menu/home06.jpg" alt="" class="w-100"></div>
+															<span>Digital Agency</span>
+														</a>
+													</div>
+													<div class="col-lg-3">
+														<a href="index-7" class="home-item w-100">
+															<div class="img-item"><img src="assets/images/menu/home07.jpg" alt="" class="w-100"></div>
+															<span>Coder Ai</span>
+														</a>
+													</div>
+													<div class="col-lg-3">
+														<a href="index-8" class="home-item w-100">
+															<div class="img-item"><img src="assets/images/menu/home08.jpg" alt="" class="w-100"></div>
+															<span>Fitness AI</span>
+														</a>
+													</div>
+												</div>
+											</li>
+										</ul>
+									</li>
+									<li class="nav-item dropdown mega-dropdown-sm">
+							        	<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">Pages
+										</a>
+						                <ul class="dropdown-menu">
+							                <li class="row gx-1">
+												<div class="col-lg-4">
+													<div class="menu-column">
+														<h6 class="mega-menu-title">Essential</h6>
+														<ul class="style-none mega-dropdown-list">
+															<li><a href="about-us-v1" class="dropdown-item"><span>About Us 1</span></a></li>
+															<li><a href="about-us-v2" class="dropdown-item"><span>About Us 2</span></a></li>
+															<li><a href="service-v1" class="dropdown-item"><span>Service 1</span></a></li>
+															<li><a href="service-v2" class="dropdown-item"><span>Service 2</span></a></li>
+															<li><a href="service-details" class="dropdown-item"><span>Service Details</span></a></li>
+															<li><a href="team" class="dropdown-item"><span>Our Team</span></a></li>
+														</ul>
+													</div> <!--/.menu-column -->
+												</div>
+												<div class="col-lg-4">
+													<div class="menu-column">
+														<h6 class="mega-menu-title">Features</h6>
+														<ul class="style-none mega-dropdown-list">
+															<li><a href="pricing" class="dropdown-item"><span>Pricing</span></a></li>
+															<li><a href="faq" class="dropdown-item"><span>Faq's</span></a></li>
+															<li><a href="testimonials" class="dropdown-item"><span>Testimonial</span></a></li>
+															<li><a href="404" class="dropdown-item"><span>404 Error</span></a></li>
+															<li><a href="login" class="dropdown-item"><span>Login</span></a></li>
+															<li><a href="signup" class="dropdown-item"><span>Signup</span></a></li>
+														</ul>
+													</div> <!--/.menu-column -->
+												</div>
+												<div class="col-lg-4">
+													<div class="menu-column">
+														<h6 class="mega-menu-title">Shop</h6>
+														<ul class="style-none mega-dropdown-list">
+															<li><a href="shop-grid" class="dropdown-item"><span>Shop Grid</span></a></li>
+															<li><a href="shop-details" class="dropdown-item"><span>Shop Details</span></a></li>
+															<li><a href="cart" class="dropdown-item"><span>Cart</span></a></li>
+															<li><a href="checkout" class="dropdown-item"><span>Checkout</span></a></li>
+														</ul>
+													</div> <!--/.menu-column -->
+												</div>
+											</li>
+						                </ul>
+						            </li>
+									<li class="nav-item dropdown">
+										<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+											data-bs-auto-close="outside" aria-expanded="false">Project
+										</a>
+										<ul class="dropdown-menu">
+											<li><a href="project-v1" class="dropdown-item"><span>Project 1</span></a></li>
+											<li><a href="project-v2" class="dropdown-item"><span>Project 2</span></a></li>
+											<li><a href="project-v3" class="dropdown-item"><span>Project 3</span></a></li>
+											<li><a href="project-v4" class="dropdown-item"><span>Project 4</span></a></li>
+											<li><a href="project-v5" class="dropdown-item"><span>Project 5</span></a></li>
+											<li><a href="project-v6" class="dropdown-item"><span>Project 6</span></a></li>
+											<li><a href="project-details" class="dropdown-item"><span>Project Details</span></a></li>
+										</ul>
+									</li>
+									<li class="nav-item dropdown">
+										<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+											data-bs-auto-close="outside" aria-expanded="false">Blog
+										</a>
+										<ul class="dropdown-menu">
+											<li><a href="blog-v1" class="dropdown-item"><span>Blog 3 column</span></a></li>
+											<li><a href="blog-v2" class="dropdown-item"><span>Blog List</span></a></li>
+											<li><a href="blog-details" class="dropdown-item"><span>Blog Details</span></a></li>
+										</ul>
+									</li>
+									<li class="nav-item">
+										<a class="nav-link" href="contact">Contact</a>
+									</li>
+									<li class="d-md-none ps-3 pe-3 mt-20">
+										<a href="signup" class="fw-500 text-center w-100 signup-btn-one version-three">Signup</a>
+									</li>
+								</ul>
+							</div>
+						</nav>
+					</div>
+				</div> <!--/.top-header-->
+			</div> <!-- /.inner-content -->
+		</header> 
+		<!-- /.theme-main-menu -->
+
+
+
+        <!-- 
+        =============================================
+        	Cart Page
+        ============================================== 
+        -->
+        <div class="cart-section pt-250 lg-pt-200 pb-100 sm-pb-50">
+            <div class="container">
+                <form action="#" class="cart-list-form">
+                    <div class="table-responsive">
+                        <table class="table">
+                            <thead>
+                                <tr>
+                                    <th colspan="2">Product</th>
+                                    <th>Price</th>
+                                    <th>QTY</th>
+                                    <th>Total</th>
+                                    <th>&nbsp;</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="product-thumbnails"><a href="#" class="product-img"><img src="assets/images/shop/img_15.jpg" alt=""></a></td>
+                                    <td class="product-info">
+                                        <a href="#" class="product-name">Book Of Psalms</a>
+                                        <div class="serial">#859632007881</div>
+                                        <ul class="style-none">
+                                            <li class="size">Size: 23”</li>
+                                            <li class="color">Color: Red</li>
+                                        </ul>
+                                    </td>
+                                    <td class="price"><span>$17.99</span></td>
+                                    <td class="quantity">
+                                        <ul class="order-box style-none">
+                                            <li>
+                                                <div class="btn value-decrease">-</div>
+                                            </li>
+                                            <li><input type="number" min="1" max="22" value="1" disabled
+                                                    class="product-value val"></li>
+                                            <li>
+                                                <div class="btn value-increase">+ </div>
+                                            </li>
+                                        </ul>
+                                    </td>
+                                    <td class="price total-price"><span>$17.99</span></td>
+                                    <td><a href="#" class="remove-product">x</a></td>
+                                </tr>
+                                <tr>
+                                    <td class="product-thumbnails"><a href="#" class="product-img"><img src="assets/images/shop/img_13.jpg" alt=""></a></td>
+                                    <td class="product-info">
+                                        <a href="#" class="product-name">Milk And Honey</a>
+                                        <div class="serial">#859632007881</div>
+                                        <ul class="style-none">
+                                            <li class="size">Size: 23”</li>
+                                            <li class="color">Color: N/A</li>
+                                        </ul>
+                                    </td>
+                                    <td class="price"><span>$11.99</span></td>
+                                    <td class="quantity">
+                                        <ul class="order-box style-none">
+                                            <li>
+                                                <div class="btn value-decrease">-</div>
+                                            </li>
+                                            <li><input type="number" min="1" max="22" value="1" disabled
+                                                    class="product-value val"></li>
+                                            <li>
+                                                <div class="btn value-increase">+ </div>
+                                            </li>
+                                        </ul>
+                                    </td>
+                                    <td class="price total-price"><span>$11.99</span></td>
+                                    <td><a href="#" class="remove-product">x</a></td>
+                                </tr>
+                                <tr>
+                                    <td class="product-thumbnails"><a href="#" class="product-img"><img src="assets/images/shop/img_14.jpg" alt=""></a></td>
+                                    <td class="product-info">
+                                        <a href="#" class="product-name">The First Waves</a>
+                                        <div class="serial">#859632007881</div>
+                                        <ul class="style-none">
+                                            <li class="size">Size: N/A</li>
+                                            <li class="color">Color: Red</li>
+                                        </ul>
+                                    </td>
+                                    <td class="price"><span>$23.99</span></td>
+                                    <td class="quantity">
+                                        <ul class="order-box style-none">
+                                            <li>
+                                                <div class="btn value-decrease">-</div>
+                                            </li>
+                                            <li><input type="number" min="1" max="22" value="1" disabled
+                                                    class="product-value val"></li>
+                                            <li>
+                                                <div class="btn value-increase">+ </div>
+                                            </li>
+                                        </ul>
+                                    </td>
+                                    <td class="price total-price"><span>$23.99</span></td>
+                                    <td><a href="#" class="remove-product">x</a></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div> <!-- /.table-responsive -->
+        
+                    <div class="d-sm-flex justify-content-between cart-footer">
+                        <div class="coupon-section d-flex flex-column">
+                            <div class="coupon-form d-lg-flex align-items-center">
+                                <input type="text" placeholder="Enter your code">
+                                <button class="btn-twenty tran3s md-mt-20 xs-mb-20">Apply Coupne</button>
+                            </div> <!-- /.coupon-form -->
+                            <div class="mt-auto"><button class="btn-twenty tran3s update-cart-button">Update cart</button></div>
+                        </div> <!-- /.coupon-section -->
+        
+                        <div class="cart-total-section d-flex flex-column sm-pt-40">
+                            <table class="cart-total-table">
+                                <tbody>
+                                    <tr>
+                                        <th>Subtotal</th>
+                                        <td>$53.97</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Shipping Cost</th>
+                                        <td>$13.00</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Total</th>
+                                        <td>$66.97</td>
+                                    </tr>
+                                </tbody>
+                            </table> <!-- /.cart-total-table -->
+                            <a href="checkout" class="btn-twenty tran3s checkout-process mt-30">Checkout</a>
+                        </div>
+                    </div> <!-- /.cart-footer -->
+                </form>
+            </div> <!-- /.container -->
+        </div> <!-- /.cart-section -->
+
+
+
+
+
+
+		<!-- Optional JavaScript _____________________________  -->
+
+		<!-- jQuery first, then Bootstrap JS -->
+	<?= $this->include('partials/vendor-scripts') ?>
+        <!-- isotop -->
+		<script  src="assets/vendor/isotope.pkgd.min.js"></script>
+
+	</div> <!-- /.main-page-wrapper -->
+</body>
+
+</html>

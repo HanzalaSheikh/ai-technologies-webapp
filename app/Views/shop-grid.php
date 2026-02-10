@@ -1,0 +1,593 @@
+<?php include 'partials/main.php'; ?>
+
+<?= $this->include('partials/title-meta') ?>
+
+<?= $this->include('partials/head-css') ?>
+<body>
+	<div class="main-page-wrapper">
+		<!-- ===================================================
+			Loading Transition
+		==================================================== -->
+<?php include 'partials/preloader.php'; ?>
+
+
+		
+		<!-- 
+		=============================================
+			Theme Main Menu
+		============================================== 
+		-->
+		<header class="theme-main-menu menu-style-four gap-one bottom-border menu-overlay sticky-menu">
+			<div class="inner-content">
+				<div class="top-header position-relative">
+					<div class="d-flex align-items-center justify-content-between">
+						<div class="logo order-lg-0">
+							<a href="index" class="d-flex align-items-center">
+								<img src="assets/images/logo/logo_10.svg" alt="">
+							</a>
+						</div>
+						<!-- logo -->
+						<div class="right-widget ms-auto ms-lg-0 me-3 me-lg-0 order-lg-3">
+							<ul class="d-flex align-items-center style-none">
+								<li class="d-flex align-items-center me-lg-4 me-3">
+                                    <img src="assets/images/icon/icon_28.svg" alt="" class="icon me-2"> 
+                                    <a href="login" class="fw-500">Login</a>
+                                </li>
+								<li class="d-none d-md-block">
+                                    <a href="signup" class="fw-500 signup-btn-one version-three">Signup</a>
+                                </li>
+								<li class="ms-lg-4 ms-md-3">
+									<div class="cart-group-wrapper">
+										<button class="dropdown-toggle cart-icon version-three d-flex align-items-center justify-content-center rounded-circle" type="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
+											<img src="assets/images/icon/icon_43.svg" alt="" class="icon">
+										</button>
+										<div class="dropdown-menu dropdown-menu-end">
+											<ul class="style-none cart-product-list">
+												<li class="d-flex align-items-center selected-item">
+													<a href="#" class="item-img d-flex align-items-center justify-content-center">
+														<img src="assets/images/shop/img_13.jpg" alt="">
+													</a>
+													<div class="item-info">
+														<a href="shop-details" class="name">Milk and honey</a>
+														<div class="price">$38.00 <span class="quantity">x 1</span> <a href="#" class="delete-item tran3s" title="Delete Item"><i class="fa-solid fa-delete-left"></i></a></div>
+													</div> <!-- /.item-info -->
+												</li> <!-- /.selected-item -->
+												<li class="d-flex align-items-center selected-item">
+													<a href="#" class="item-img d-flex align-items-center justify-content-center">
+														<img src="assets/images/shop/img_14.jpg" alt="">
+													</a>
+													<div class="item-info">
+														<a href="shop-details" class="name">Legendary Movies</a>
+														<div class="price">$125.00 <span class="quantity">x 1</span> <a href="#" class="delete-item tran3s" title="Delete Item"><i class="fa-solid fa-delete-left"></i></a></div>
+													</div> <!-- /.item-info -->
+												</li> <!-- /.selected-item -->
+											</ul> <!-- /.cart-product-list -->
+											<div class="subtotal d-flex justify-content-between align-items-center">
+												<div class="title">Subtotal</div>
+												<div class="total-price">$163.00</div>
+											</div>
+											<ul class="style-none button-group">
+												<li><a href="cart" class="view-cart">View Cart</a></li>
+												<li><a href="checkout" class="checkout">Checkout</a></li>
+											</ul>
+										</div>
+									</div>
+									<!-- /.cart-group-wrapper -->
+								</li>
+							</ul>
+						</div>
+						<nav class="navbar navbar-expand-lg p0 order-lg-2 ms-lg-5">
+							<button class="navbar-toggler d-block d-lg-none" type="button" data-bs-toggle="collapse"
+								data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+								aria-label="Toggle navigation">
+								<span></span>
+							</button>
+							<div class="collapse navbar-collapse" id="navbarNav">
+								<ul class="navbar-nav align-items-lg-center">
+									<li class="d-block d-lg-none"><div class="logo"><a href="index" class="d-block"><img src="assets/images/logo/logo_10.svg" alt=""></a></div></li>
+									<li class="nav-item dropdown mega-dropdown">
+										<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+											data-bs-auto-close="outside" aria-expanded="false">Home
+										</a>
+										<ul class="dropdown-menu">
+											<li class="pe-3 ps-3">
+												<div class="row gx-3">
+													<div class="col-lg-3">
+														<a href="index" class="home-item w-100">
+															<div class="img-item"><img src="assets/images/menu/home01.jpg" alt="" class="w-100"></div>
+															<span>Sound AI</span>
+														</a>
+													</div>
+													<div class="col-lg-3">
+														<a href="index-2" class="home-item w-100">
+															<div class="img-item"><img src="assets/images/menu/home02.jpg" alt="" class="w-100"></div>
+															<span>Text Generator</span>
+														</a>
+													</div>
+													<div class="col-lg-3">
+														<a href="index-3" class="home-item w-100">
+															<div class="img-item"><img src="assets/images/menu/home03.jpg" alt="" class="w-100"></div>
+															<span>Chatbot AI</span>
+														</a>
+													</div>
+													<div class="col-lg-3">
+														<a href="index-4" class="home-item w-100">
+															<div class="img-item"><img src="assets/images/menu/home04.jpg" alt="" class="w-100"></div>
+															<span>Video AI</span>
+														</a>
+													</div>
+													<div class="col-lg-3">
+														<a href="index-5" class="home-item w-100">
+															<div class="img-item"><img src="assets/images/menu/home05.jpg" alt="" class="w-100"></div>
+															<span>Image AI</span>
+														</a>
+													</div>
+													<div class="col-lg-3">
+														<a href="index-6" class="home-item w-100">
+															<div class="img-item"><img src="assets/images/menu/home06.jpg" alt="" class="w-100"></div>
+															<span>Digital Agency</span>
+														</a>
+													</div>
+													<div class="col-lg-3">
+														<a href="index-7" class="home-item w-100">
+															<div class="img-item"><img src="assets/images/menu/home07.jpg" alt="" class="w-100"></div>
+															<span>Coder Ai</span>
+														</a>
+													</div>
+													<div class="col-lg-3">
+														<a href="index-8" class="home-item w-100">
+															<div class="img-item"><img src="assets/images/menu/home08.jpg" alt="" class="w-100"></div>
+															<span>Fitness AI</span>
+														</a>
+													</div>
+												</div>
+											</li>
+										</ul>
+									</li>
+									<li class="nav-item dropdown mega-dropdown-sm">
+							        	<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">Pages
+										</a>
+						                <ul class="dropdown-menu">
+							                <li class="row gx-1">
+												<div class="col-lg-4">
+													<div class="menu-column">
+														<h6 class="mega-menu-title">Essential</h6>
+														<ul class="style-none mega-dropdown-list">
+															<li><a href="about-us-v1" class="dropdown-item"><span>About Us 1</span></a></li>
+															<li><a href="about-us-v2" class="dropdown-item"><span>About Us 2</span></a></li>
+															<li><a href="service-v1" class="dropdown-item"><span>Service 1</span></a></li>
+															<li><a href="service-v2" class="dropdown-item"><span>Service 2</span></a></li>
+															<li><a href="service-details" class="dropdown-item"><span>Service Details</span></a></li>
+															<li><a href="team" class="dropdown-item"><span>Our Team</span></a></li>
+														</ul>
+													</div> <!--/.menu-column -->
+												</div>
+												<div class="col-lg-4">
+													<div class="menu-column">
+														<h6 class="mega-menu-title">Features</h6>
+														<ul class="style-none mega-dropdown-list">
+															<li><a href="pricing" class="dropdown-item"><span>Pricing</span></a></li>
+															<li><a href="faq" class="dropdown-item"><span>Faq's</span></a></li>
+															<li><a href="testimonials" class="dropdown-item"><span>Testimonial</span></a></li>
+															<li><a href="404" class="dropdown-item"><span>404 Error</span></a></li>
+															<li><a href="login" class="dropdown-item"><span>Login</span></a></li>
+															<li><a href="signup" class="dropdown-item"><span>Signup</span></a></li>
+														</ul>
+													</div> <!--/.menu-column -->
+												</div>
+												<div class="col-lg-4">
+													<div class="menu-column">
+														<h6 class="mega-menu-title">Shop</h6>
+														<ul class="style-none mega-dropdown-list">
+															<li><a href="shop-grid" class="dropdown-item"><span>Shop Grid</span></a></li>
+															<li><a href="shop-details" class="dropdown-item"><span>Shop Details</span></a></li>
+															<li><a href="cart" class="dropdown-item"><span>Cart</span></a></li>
+															<li><a href="checkout" class="dropdown-item"><span>Checkout</span></a></li>
+														</ul>
+													</div> <!--/.menu-column -->
+												</div>
+											</li>
+						                </ul>
+						            </li>
+									<li class="nav-item dropdown">
+										<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+											data-bs-auto-close="outside" aria-expanded="false">Project
+										</a>
+										<ul class="dropdown-menu">
+											<li><a href="project-v1" class="dropdown-item"><span>Project 1</span></a></li>
+											<li><a href="project-v2" class="dropdown-item"><span>Project 2</span></a></li>
+											<li><a href="project-v3" class="dropdown-item"><span>Project 3</span></a></li>
+											<li><a href="project-v4" class="dropdown-item"><span>Project 4</span></a></li>
+											<li><a href="project-v5" class="dropdown-item"><span>Project 5</span></a></li>
+											<li><a href="project-v6" class="dropdown-item"><span>Project 6</span></a></li>
+											<li><a href="project-details" class="dropdown-item"><span>Project Details</span></a></li>
+										</ul>
+									</li>
+									<li class="nav-item dropdown">
+										<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+											data-bs-auto-close="outside" aria-expanded="false">Blog
+										</a>
+										<ul class="dropdown-menu">
+											<li><a href="blog-v1" class="dropdown-item"><span>Blog 3 column</span></a></li>
+											<li><a href="blog-v2" class="dropdown-item"><span>Blog List</span></a></li>
+											<li><a href="blog-details" class="dropdown-item"><span>Blog Details</span></a></li>
+										</ul>
+									</li>
+									<li class="nav-item">
+										<a class="nav-link" href="contact">Contact</a>
+									</li>
+									<li class="d-md-none ps-3 pe-3 mt-20">
+										<a href="signup" class="fw-500 text-center w-100 signup-btn-one version-three">Signup</a>
+									</li>
+								</ul>
+							</div>
+						</nav>
+					</div>
+				</div> <!--/.top-header-->
+			</div> <!-- /.inner-content -->
+		</header> 
+		<!-- /.theme-main-menu -->
+
+
+
+        <!-- 
+        =============================================
+        	Product Section One
+        ============================================== 
+        -->
+        <div class="product-section-one mt-250 lg-mt-150">
+            <div class="container">
+                <div class="shop-page-header d-lg-flex align-items-center justify-content-between">
+                    <p class="m0 md-pb-20">Showing <span class="fw-500 text-dark">1–9</span> of <span class="fw-500 text-dark">150</span> results</p>
+                    <ul class="shop-filter-one style-none d-md-flex align-items-center">
+                        <li class="me-md-3 sm-mb-10">
+                            <select class="theme-select-menu">
+                                <option value="Price">Price</option>
+                                <option value="Price: low to high">Price: low to high</option>
+                                <option value="Price: high to low">Price: high to low</option>
+                            </select>
+                        </li>
+                        <li class="me-md-3 sm-mb-10">
+                            <select class="theme-select-menu">
+                                <option value="Category">Category</option>
+                                <option value="Mens items">Books</option>
+                                <option value="Womens items">Visiting Card</option>
+                                <option value="Womens items">Magazine</option>
+                            </select>
+                        </li>
+                        <li>
+                            <select class="theme-select-menu">
+                                <option value="Popularity">Popularity</option>
+                                <option value="Trending items">Trending items</option>
+                                <option value="Newest items">Newest items</option>
+                            </select>
+                        </li>
+                    </ul>
+                </div> <!-- /.shop-page-header -->
+        
+                <div class="products-wrapper border-bottom pb-100 lg-pb-60 mt-40">
+                    <div class="row gx-xxl-5">
+                        <div class="col-lg-4 col-sm-6" data-aos="fade-up" data-aos-delay="100">
+                            <div class="product-block-one mb-60 md-mb-40">
+                                <div class="img-holder style-two">
+                                    <a href="shop-details" class="d-flex align-items-center justify-content-center h-100">
+                                        <img src="assets/images/shop/img_01.jpg" alt="" class="product-img tran4s w-100">
+                                    </a>
+                                    <a href="shop-details" class="cart-icon"><i class="bi bi-suit-heart"></i></a>
+                                    <a href="cart" class="cart-button">Add to cart</a>
+                                </div> <!-- /.img-holder -->
+                                <div class="product-meta">
+                                    <div class="d-lg-flex align-items-center justify-content-between">
+                                        <a href="shop-details" class="product-title">Milk and honey</a>
+                                        <ul class="style-none d-flex rating">
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star"></i></li>
+                                        </ul>
+                                    </div>
+                                    <div class="price">$11.99</div>
+                                </div> <!-- /.product-meta -->
+                            </div> <!-- /.product-block-two -->
+                        </div>
+                        <div class="col-lg-4 col-sm-6" data-aos="fade-up" data-aos-delay="100">
+                            <div class="product-block-one mb-60 md-mb-40">
+                                <div class="img-holder style-two">
+                                    <a href="shop-details" class="d-flex align-items-center justify-content-center h-100">
+                                        <img src="assets/images/shop/img_02.jpg" alt="" class="product-img tran4s w-100">
+                                    </a>
+                                    <a href="shop-details" class="cart-icon"><i class="bi bi-suit-heart"></i></a>
+                                    <a href="cart" class="cart-button">Add to cart</a>
+                                </div> <!-- /.img-holder -->
+                                <div class="product-meta">
+                                    <div class="d-lg-flex align-items-center justify-content-between">
+                                        <a href="shop-details" class="product-title">Book of Psalms</a>
+                                        <ul class="style-none d-flex rating">
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                        </ul>
+                                    </div>
+                                    <div class="price">$17.99</div>
+                                </div> <!-- /.product-meta -->
+                            </div> <!-- /.product-block-two -->
+                        </div>
+                        <div class="col-lg-4 col-sm-6" data-aos="fade-up" data-aos-delay="100">
+                            <div class="product-block-one mb-60 md-mb-40">
+                                <div class="img-holder style-two">
+                                    <a href="shop-details" class="d-flex align-items-center justify-content-center h-100">
+                                        <img src="assets/images/shop/img_03.jpg" alt="" class="product-img tran4s w-100">
+                                    </a>
+                                    <a href="shop-details" class="cart-icon"><i class="bi bi-suit-heart"></i></a>
+                                    <a href="cart" class="cart-button">Add to cart</a>
+                                </div> <!-- /.img-holder -->
+                                <div class="product-meta">
+                                    <div class="d-lg-flex align-items-center justify-content-between">
+                                        <a href="shop-details" class="product-title">The little Hygge</a>
+                                        <ul class="style-none d-flex rating">
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                        </ul>
+                                    </div>
+                                    <div class="price">$23.99</div>
+                                </div> <!-- /.product-meta -->
+                            </div> <!-- /.product-block-two -->
+                        </div>
+                        <div class="col-lg-4 col-sm-6" data-aos="fade-up" data-aos-delay="100">
+                            <div class="product-block-one mb-60 md-mb-40">
+                                <div class="img-holder style-two">
+                                    <a href="shop-details" class="d-flex align-items-center justify-content-center h-100">
+                                        <img src="assets/images/shop/img_04.jpg" alt="" class="product-img tran4s w-100">
+                                    </a>
+                                    <a href="shop-details" class="cart-icon"><i class="bi bi-suit-heart"></i></a>
+                                    <a href="cart" class="cart-button">Add to cart</a>
+                                </div> <!-- /.img-holder -->
+                                <div class="product-meta">
+                                    <div class="d-lg-flex align-items-center justify-content-between">
+                                        <a href="shop-details" class="product-title">The first Waves</a>
+                                        <ul class="style-none d-flex rating">
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star"></i></li>
+                                        </ul>
+                                    </div>
+                                    <div class="price">$23.99</div>
+                                </div> <!-- /.product-meta -->
+                            </div> <!-- /.product-block-two -->
+                        </div>
+                        <div class="col-lg-4 col-sm-6" data-aos="fade-up" data-aos-delay="100">
+                            <div class="product-block-one mb-60 md-mb-40">
+                                <div class="img-holder style-two">
+                                    <a href="shop-details" class="d-flex align-items-center justify-content-center h-100">
+                                        <img src="assets/images/shop/img_05.jpg" alt="" class="product-img tran4s w-100">
+                                    </a>
+                                    <a href="shop-details" class="cart-icon"><i class="bi bi-suit-heart"></i></a>
+                                    <a href="cart" class="cart-button">Add to cart</a>
+                                </div> <!-- /.img-holder -->
+                                <div class="product-meta">
+                                    <div class="d-lg-flex align-items-center justify-content-between">
+                                        <a href="shop-details" class="product-title">HYPEBEAST volume 2</a>
+                                        <ul class="style-none d-flex rating">
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                        </ul>
+                                    </div>
+                                    <div class="price">$12.99</div>
+                                </div> <!-- /.product-meta -->
+                            </div> <!-- /.product-block-two -->
+                        </div>
+                        <div class="col-lg-4 col-sm-6" data-aos="fade-up" data-aos-delay="100">
+                            <div class="product-block-one mb-60 md-mb-40">
+                                <div class="img-holder style-two">
+                                    <a href="shop-details" class="d-flex align-items-center justify-content-center h-100">
+                                        <img src="assets/images/shop/img_06.jpg" alt="" class="product-img tran4s w-100">
+                                    </a>
+                                    <a href="shop-details" class="cart-icon"><i class="bi bi-suit-heart"></i></a>
+                                    <a href="cart" class="cart-button">Add to cart</a>
+                                </div> <!-- /.img-holder -->
+                                <div class="product-meta">
+                                    <div class="d-lg-flex align-items-center justify-content-between">
+                                        <a href="shop-details" class="product-title">The great Issac</a>
+                                        <ul class="style-none d-flex rating">
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star"></i></li>
+                                        </ul>
+                                    </div>
+                                    <div class="price">$13.99</div>
+                                </div> <!-- /.product-meta -->
+                            </div> <!-- /.product-block-two -->
+                        </div>
+                        <div class="col-lg-4 col-sm-6" data-aos="fade-up" data-aos-delay="100">
+                            <div class="product-block-one mb-60 md-mb-40">
+                                <div class="img-holder style-two">
+                                    <a href="shop-details" class="d-flex align-items-center justify-content-center h-100">
+                                        <img src="assets/images/shop/img_07.jpg" alt="" class="product-img tran4s w-100">
+                                    </a>
+                                    <a href="shop-details" class="cart-icon"><i class="bi bi-suit-heart"></i></a>
+                                    <a href="cart" class="cart-button">Add to cart</a>
+                                </div> <!-- /.img-holder -->
+                                <div class="product-meta">
+                                    <div class="d-lg-flex align-items-center justify-content-between">
+                                        <a href="shop-details" class="product-title">Legendary Movies</a>
+                                        <ul class="style-none d-flex rating">
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star"></i></li>
+                                        </ul>
+                                    </div>
+                                    <div class="price">$17.99</div>
+                                </div> <!-- /.product-meta -->
+                            </div> <!-- /.product-block-two -->
+                        </div>
+                        <div class="col-lg-4 col-sm-6" data-aos="fade-up" data-aos-delay="100">
+                            <div class="product-block-one mb-60 md-mb-40">
+                                <div class="img-holder style-two">
+                                    <a href="shop-details" class="d-flex align-items-center justify-content-center h-100">
+                                        <img src="assets/images/shop/img_08.jpg" alt="" class="product-img tran4s w-100">
+                                    </a>
+                                    <a href="shop-details" class="cart-icon"><i class="bi bi-suit-heart"></i></a>
+                                    <a href="cart" class="cart-button">Add to cart</a>
+                                </div> <!-- /.img-holder -->
+                                <div class="product-meta">
+                                    <div class="d-lg-flex align-items-center justify-content-between">
+                                        <a href="shop-details" class="product-title">increment frontend</a>
+                                        <ul class="style-none d-flex rating">
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                        </ul>
+                                    </div>
+                                    <div class="price">$19.99</div>
+                                </div> <!-- /.product-meta -->
+                            </div> <!-- /.product-block-two -->
+                        </div>
+                        <div class="col-lg-4 col-sm-6" data-aos="fade-up" data-aos-delay="100">
+                            <div class="product-block-one mb-60 md-mb-40">
+                                <div class="img-holder style-two">
+                                    <a href="shop-details" class="d-flex align-items-center justify-content-center h-100">
+                                        <img src="assets/images/shop/img_09.jpg" alt="" class="product-img tran4s w-100">
+                                    </a>
+                                    <a href="shop-details" class="cart-icon"><i class="bi bi-suit-heart"></i></a>
+                                    <a href="cart" class="cart-button">Add to cart</a>
+                                </div> <!-- /.img-holder -->
+                                <div class="product-meta">
+                                    <div class="d-lg-flex align-items-center justify-content-between">
+                                        <a href="shop-details" class="product-title">Cereal Travel</a>
+                                        <ul class="style-none d-flex rating">
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star-fill"></i></li>
+                                            <li><i class="bi bi-star"></i></li>
+                                        </ul>
+                                    </div>
+                                    <div class="price">$31.99</div>
+                                </div> <!-- /.product-meta -->
+                            </div> <!-- /.product-block-two -->
+                        </div>
+                    </div>
+
+                    <ul class="pagination-two style-none d-flex justify-content-center align-items-center pt-30 lg-pt-10">
+                        <li><a href="#" class="active">1</a></li>
+                        <li><a href="#">2</a></li>
+                        <li>
+                            <a href="#" class="d-flex align-items-center justify-content-center">
+                                <span>Next</span>
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </div> <!-- /.products-wrapper -->
+            </div>
+        </div> <!-- /.product-section-one -->
+
+
+
+		<!--
+		=====================================================
+			Footer One
+		=====================================================
+		-->
+		<div class="footer-one version-five">
+			<div class="container">
+				<div class="position-relative">
+					<div class="row">
+						<div class="col-lg-5 me-auto">
+							<div class="footer-intro mb-40 me-lg-5 pe-xxl-4">
+								<h3>Subscribe to our <span>newsletter.</span></h3>
+								<form action="#" class="position-relative">
+									<input type="email" placeholder="Your email address">
+									<button class="tran3s"><img src="assets/images/icon/icon_13.svg" alt="" class="me-auto"></button>
+								</form>
+							</div>
+						</div>
+						<div class="col-lg-2 col-md-4 col-6">
+							<div class="footer-nav mb-30">
+								<ul class="footer-nav-link style-none">
+									<li><a href="about-us-v1">About</a></li>
+									<li><a href="project-v1">Work Gallery</a></li>
+									<li><a href="pricing">Pricing</a></li>
+									<li><a href="blog-v1">Blog</a></li>
+									<li><a href="contact">Contact</a></li>
+								</ul>
+							</div>
+						</div>
+						<div class="col-lg-2 col-md-4 col-6">
+							<div class="footer-nav mb-30">
+								<ul class="footer-nav-link style-none">
+									<li><a href="faq">Faq’s</a></li>
+									<li><a href="faq">Privacy Policy</a></li>
+									<li><a href="faq">Terms</a></li>
+								</ul>
+							</div>
+						</div>
+						<div class="col-lg-3 col-md-4">
+							<div class="footer-contact mb-30 ps-xxl-5">
+								<p class="fw-500">210 Wallent Street, California, Main OC, USA</p>
+								<a href="tel:(+91) 0187 34 377" class="tel fw-bold tran3s">(+91) 0187 34 377</a>
+								<ul class="style-none d-flex align-items-center social-icon">
+									<li><a href="#"><i class="fa-brands fa-facebook"></i></a></li>
+									<li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+									<li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+					
+				</div>
+			</div>
+			<div class="container">
+				<div class="bottom-footer">
+					<div class="d-md-flex align-items-center justify-content-between">
+						<div class="d-flex justify-content-center align-items-center sm-mb-20">
+							<ul class="style-none d-flex justify-content-center">
+								<li><a href="faq">Demo .</a></li>
+								<li><a href="team">Partners .</a></li>
+								<li><a href="blog-v2">Careers</a></li>
+							</ul>
+						</div>
+						<p class="copyright-text text-center m0"><span>@2025 Retro.</span> All Right Reserved</p>
+					</div>
+				</div>
+			</div>
+		</div> <!-- /.footer-one -->
+
+
+
+
+		<button class="scroll-top">
+			<i class="bi bi-arrow-up-short"></i>
+		</button>
+
+
+
+
+		<!-- Optional JavaScript _____________________________  -->
+
+		<!-- jQuery first, then Bootstrap JS -->
+	<?= $this->include('partials/vendor-scripts') ?>
+        <!-- isotop -->
+		<script  src="assets/vendor/isotope.pkgd.min.js"></script>
+
+	</div> <!-- /.main-page-wrapper -->
+</body>
+
+</html>

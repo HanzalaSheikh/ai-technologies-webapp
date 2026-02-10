@@ -1,0 +1,477 @@
+<?= $this->include('partials/main-dark') ?>
+
+<?= $this->include('partials/title-meta') ?>
+
+<?= $this->include('partials/head-css') ?>
+
+<body>
+	<div class="main-page-wrapper">
+		<!-- ===================================================
+			Loading Transition
+		==================================================== -->
+		<?php include 'partials/preloader.php'; ?>
+
+
+		
+		<!-- 
+		=============================================
+			Theme Main Menu
+		============================================== 
+		-->
+		<header class="theme-main-menu menu-style-four gap-one bottom-border menu-overlay sticky-menu">
+			<div class="inner-content">
+				<div class="top-header position-relative">
+					<div class="d-flex align-items-center justify-content-between">
+						<div class="logo order-lg-0">
+							<a href="index-dark" class="d-flex align-items-center">
+								<img src="assets/images/logo/logo_10_w.svg" alt="">
+							</a>
+						</div>
+						<!-- logo -->
+						<div class="right-widget ms-auto ms-lg-0 me-3 me-lg-0 order-lg-3">
+							<ul class="d-flex align-items-center style-none">
+								<li class="d-flex align-items-center me-lg-4 me-3">
+                                    <img src="assets/images/icon/icon_01.svg" alt="" class="icon me-2"> 
+                                    <a href="login-dark" class="fw-500 text-white">Login</a>
+                                </li>
+								<li class="d-none d-md-block">
+                                    <a href="signup-dark" class="fw-500 signup-btn-one">Signup</a>
+                                </li>
+								<li class="ms-lg-4 ms-md-3">
+									<div class="cart-group-wrapper">
+										<button class="dropdown-toggle cart-icon d-flex align-items-center justify-content-center rounded-circle" type="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
+											<img src="assets/images/icon/icon_02.svg" alt="" class="icon">
+										</button>
+										<div class="dropdown-menu dropdown-menu-end">
+											<ul class="style-none cart-product-list">
+												<li class="d-flex align-items-center selected-item">
+													<a href="#" class="item-img d-flex align-items-center justify-content-center">
+														<img src="assets/images/shop/img_13.jpg" alt="">
+													</a>
+													<div class="item-info">
+														<a href="shop-details" class="name">Milk and honey</a>
+														<div class="price">$38.00 <span class="quantity">x 1</span> <a href="#" class="delete-item tran3s" title="Delete Item"><i class="fa-solid fa-delete-left"></i></a></div>
+													</div> <!-- /.item-info -->
+												</li> <!-- /.selected-item -->
+												<li class="d-flex align-items-center selected-item">
+													<a href="#" class="item-img d-flex align-items-center justify-content-center">
+														<img src="assets/images/shop/img_14.jpg" alt="">
+													</a>
+													<div class="item-info">
+														<a href="shop-details" class="name">Legendary Movies</a>
+														<div class="price">$125.00 <span class="quantity">x 1</span> <a href="#" class="delete-item tran3s" title="Delete Item"><i class="fa-solid fa-delete-left"></i></a></div>
+													</div> <!-- /.item-info -->
+												</li> <!-- /.selected-item -->
+											</ul> <!-- /.cart-product-list -->
+											<div class="subtotal d-flex justify-content-between align-items-center">
+												<div class="title">Subtotal</div>
+												<div class="total-price">$163.00</div>
+											</div>
+											<ul class="style-none button-group">
+												<li><a href="cart-dark" class="view-cart">View Cart</a></li>
+												<li><a href="checkout-dark" class="checkout">Checkout</a></li>
+											</ul>
+										</div>
+									</div>
+									<!-- /.cart-group-wrapper -->
+								</li>
+							</ul>
+						</div>
+						<nav class="navbar navbar-expand-lg p0 order-lg-2 ms-lg-5">
+							<button class="navbar-toggler d-block d-lg-none" type="button" data-bs-toggle="collapse"
+								data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+								aria-label="Toggle navigation">
+								<span></span>
+							</button>
+							<div class="collapse navbar-collapse" id="navbarNav">
+								<ul class="navbar-nav align-items-lg-center">
+									<li class="d-block d-lg-none"><div class="logo"><a href="index-dark" class="d-block"><img src="assets/images/logo/logo_10_w.svg" alt=""></a></div></li>
+									<li class="nav-item dropdown mega-dropdown">
+										<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+											data-bs-auto-close="outside" aria-expanded="false">Home
+										</a>
+										<ul class="dropdown-menu">
+											<li class="pe-3 ps-3">
+												<div class="row gx-3">
+													<div class="col-lg-3">
+														<a href="index-dark" class="home-item w-100">
+															<div class="img-item"><img src="assets/images/menu/home01_dark.jpg" alt="" class="w-100"></div>
+															<span>Sound AI</span>
+														</a>
+													</div>
+													<div class="col-lg-3">
+														<a href="index-2-dark" class="home-item w-100">
+															<div class="img-item"><img src="assets/images/menu/home02_dark.jpg" alt="" class="w-100"></div>
+															<span>Text Generator</span>
+														</a>
+													</div>
+													<div class="col-lg-3">
+														<a href="index-3-dark" class="home-item w-100">
+															<div class="img-item"><img src="assets/images/menu/home03_dark.jpg" alt="" class="w-100"></div>
+															<span>Chatbot AI</span>
+														</a>
+													</div>
+													<div class="col-lg-3">
+														<a href="index-4-dark" class="home-item w-100">
+															<div class="img-item"><img src="assets/images/menu/home04_dark.jpg" alt="" class="w-100"></div>
+															<span>Video AI</span>
+														</a>
+													</div>
+													<div class="col-lg-3">
+														<a href="index-5-dark" class="home-item w-100">
+															<div class="img-item"><img src="assets/images/menu/home05_dark.jpg" alt="" class="w-100"></div>
+															<span>Image AI</span>
+														</a>
+													</div>
+													<div class="col-lg-3">
+														<a href="index-6-dark" class="home-item w-100">
+															<div class="img-item"><img src="assets/images/menu/home06_dark.jpg" alt="" class="w-100"></div>
+															<span>Digital Agency</span>
+														</a>
+													</div>
+													<div class="col-lg-3">
+														<a href="index-7-dark" class="home-item w-100">
+															<div class="img-item"><img src="assets/images/menu/home07_dark.jpg" alt="" class="w-100"></div>
+															<span>Coder Ai</span>
+														</a>
+													</div>
+													<div class="col-lg-3">
+														<a href="index-8-dark" class="home-item w-100">
+															<div class="img-item"><img src="assets/images/menu/home08_dark.jpg" alt="" class="w-100"></div>
+															<span>Fitness AI</span>
+														</a>
+													</div>
+												</div>
+											</li>
+										</ul>
+									</li>
+									<li class="nav-item dropdown mega-dropdown-sm">
+							        	<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">Pages
+										</a>
+						                <ul class="dropdown-menu">
+							                <li class="row gx-1">
+												<div class="col-lg-4">
+													<div class="menu-column">
+														<h6 class="mega-menu-title">Essential</h6>
+														<ul class="style-none mega-dropdown-list">
+															<li><a href="about-us-v1-dark" class="dropdown-item"><span>About Us 1</span></a></li>
+															<li><a href="about-us-v2-dark" class="dropdown-item"><span>About Us 2</span></a></li>
+															<li><a href="service-v1-dark" class="dropdown-item"><span>Service 1</span></a></li>
+															<li><a href="service-v2-dark" class="dropdown-item"><span>Service 2</span></a></li>
+															<li><a href="service-details-dark" class="dropdown-item"><span>Service Details</span></a></li>
+															<li><a href="team-dark" class="dropdown-item"><span>Our Team</span></a></li>
+														</ul>
+													</div> <!--/.menu-column -->
+												</div>
+												<div class="col-lg-4">
+													<div class="menu-column">
+														<h6 class="mega-menu-title">Features</h6>
+														<ul class="style-none mega-dropdown-list">
+															<li><a href="pricing-dark" class="dropdown-item"><span>Pricing</span></a></li>
+															<li><a href="faq-dark" class="dropdown-item"><span>Faq's</span></a></li>
+															<li><a href="testimonials-dark" class="dropdown-item"><span>Testimonial</span></a></li>
+															<li><a href="404-dark" class="dropdown-item"><span>404 Error</span></a></li>
+															<li><a href="login-dark" class="dropdown-item"><span>Login</span></a></li>
+															<li><a href="signup-dark" class="dropdown-item"><span>Signup</span></a></li>
+														</ul>
+													</div> <!--/.menu-column -->
+												</div>
+												<div class="col-lg-4">
+													<div class="menu-column">
+														<h6 class="mega-menu-title">Shop</h6>
+														<ul class="style-none mega-dropdown-list">
+															<li><a href="shop-grid-dark" class="dropdown-item"><span>Shop Grid</span></a></li>
+															<li><a href="shop-details-dark" class="dropdown-item"><span>Shop Details</span></a></li>
+															<li><a href="cart-dark" class="dropdown-item"><span>Cart</span></a></li>
+															<li><a href="checkout-dark" class="dropdown-item"><span>Checkout</span></a></li>
+														</ul>
+													</div> <!--/.menu-column -->
+												</div>
+											</li>
+						                </ul>
+						            </li>
+									<li class="nav-item dropdown">
+										<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+											data-bs-auto-close="outside" aria-expanded="false">Project
+										</a>
+										<ul class="dropdown-menu">
+											<li><a href="project-v1-dark" class="dropdown-item"><span>Project 1</span></a></li>
+											<li><a href="project-v2-dark" class="dropdown-item"><span>Project 2</span></a></li>
+											<li><a href="project-v3-dark" class="dropdown-item"><span>Project 3</span></a></li>
+											<li><a href="project-v4-dark" class="dropdown-item"><span>Project 4</span></a></li>
+											<li><a href="project-v5-dark" class="dropdown-item"><span>Project 5</span></a></li>
+											<li><a href="project-v6-dark" class="dropdown-item"><span>Project 6</span></a></li>
+											<li><a href="project-details-dark" class="dropdown-item"><span>Project Details</span></a></li>
+										</ul>
+									</li>
+									<li class="nav-item dropdown">
+										<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+											data-bs-auto-close="outside" aria-expanded="false">Blog
+										</a>
+										<ul class="dropdown-menu">
+											<li><a href="blog-v1-dark" class="dropdown-item"><span>Blog 3 column</span></a></li>
+											<li><a href="blog-v2-dark" class="dropdown-item"><span>Blog List</span></a></li>
+											<li><a href="blog-details-dark" class="dropdown-item"><span>Blog Details</span></a></li>
+										</ul>
+									</li>
+									<li class="nav-item">
+										<a class="nav-link" href="contact-dark">Contact</a>
+									</li>
+									<li class="d-md-none ps-3 pe-3 mt-20">
+										<a href="signup-dark" class="fw-500 text-center w-100 signup-btn-one version-three">Signup</a>
+									</li>
+								</ul>
+							</div>
+						</nav>
+					</div>
+				</div> <!--/.top-header-->
+			</div> <!-- /.inner-content -->
+		</header>
+		<!-- /.theme-main-menu -->
+
+
+
+        <!--
+		=====================================================
+			Blog Details
+		=====================================================
+		-->
+		<div class="blog-details theme-bg-dark-two mt-110 xl-mt-90 pt-140 lg-pt-80 pb-150 lg-pb-80">
+			<div class="container">
+				<div class="position-relative">
+					<div class="row gx-xxl-5">
+						<div class="col-lg-8">
+							<div class="ps-xxl-5 ms-xxl-4">
+                                <article class="blog-meta-three mb-50">
+                                    <div class="media position-relative">
+                                        <img src="assets/images/blog/blog_img_16.jpg" alt="" class="w-100">
+                                        <div class="date">08 FEB</div>
+                                    </div>
+                                    <!-- /.media -->
+                                    <div class="post">
+                                        <ul class="author style-none d-flex align-items-center">
+                                            <li><a href="#">Rashed Ka</a></li>
+                                            <li>.</li>
+                                            <li><a href="#">6 min</a></li>
+                                            <li>.</li>
+                                            <li><a href="#">Lifestyle</a></li>
+                                        </ul>
+                                        <div class="blog-title"><h3>What steps to follow to start AI implementation</h3></div>
+
+                                        <div class="post-details-meta">
+                                            <p>Tomfoolery crikey bits and bobs brilliant bamboozled down the pub amongst brolly hanky panky, cack bonnet arse over tit burke bugger all mate bodge. cillum dolore fugiat  pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui official deserunt mollit anim id est laborum.Suspendisse interdum consectetur libero id faucib nisl. Lacus vel facilisis volutpat est velit egestas.</p>
+                                            <p>Tempus imperdiet nulla malesuada pellentesque elit eget gravida cum. Sit amet ris nullam eget felis. Enim praesent elementum facilisis leo. Ultricies leo integer.</p>
+
+                                            <div class="quote-wrapper">
+                                                <div class="position-relative">
+                                                    <div class="icon rounded-circle d-flex align-items-center justify-content-center m-auto"><img src="assets/images/icon/icon_86.svg" alt=""></div>
+                                                    <div class="text">
+                                                        <blockquote>"Artificial intelligence fuels innovation, transforming data into meaningful insights."</blockquote>
+                                                        <h6>James Bond. <span>Retro Founder</span></h6>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <!-- /.quote-wrapper -->
+                                            <p>Our expert team is dedicated to building neural networks that are custom-fitted to your business needs. We leverage both traditional and advanced architectures, delivering robust models that prioritize accuracy, efficiency, and actionable insights.</p>
+                                        </div>
+                                        <!-- /.post-details-meta -->
+
+                                        <div class="bottom-widget d-sm-flex align-items-center justify-content-between">
+                                            <ul class="d-flex align-items-center tags style-none pt-20">
+                                                <li><a href="#">Finance</a></li>
+                                                <li><a href="#">Loan</a></li>
+                                                <li><a href="#">Banking</a></li>
+                                            </ul>
+                                            <ul class="d-flex share-icon align-items-center style-none pt-20">
+                                                <li>Share:</li>
+                                                <li><a href="#"><i class="bi bi-facebook"></i></a></li>
+                                                <li><a href="#"><i class="bi bi-twitter"></i></a></li>
+                                                <li><a href="#"><i class="bi bi-instagram"></i></a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+
+                                    <div class="blog-comment-form">
+                                        <h3 class="blog-inner-title">Post A Comment</h3>
+                                        <p><a href="#" class="text-decoration-underline fw-500">Sign in</a> to post your comment or signup if you don't have any account.</p>
+                                        <form action="#" class="mt-30">
+                                            <div class="input-wrapper mb-35">
+                                                <label>Name*</label>
+                                                <input type="text" placeholder="Rashed Kabir">
+                                            </div> <!-- /.input-wrapper -->
+                                            <div class="input-wrapper mb-40">
+                                                <label>Email*</label>
+                                                <input type="email" placeholder="rshdkabir@gmail.com">
+                                            </div> <!-- /.input-wrapper -->
+                                            <div class="input-wrapper mb-30">
+                                                <textarea placeholder="Your Comment"></textarea>
+                                            </div> <!-- /.input-wrapper -->
+                                            <button class="btn-nineteen">Post Comment</button>
+                                        </form>
+                                    </div>
+                                </article>
+                                <!-- /.blog-meta-three -->
+
+                            </div>
+						</div>
+
+                        <div class="col-lg-4">
+                            <div class="sidebar-two me-xxl-5 pe-xxl-4 md-mt-60">
+                                <div class="sidebar-container theme-bg-dark-one sidebar-search">
+                                    <form action="#">
+                                        <input type="text" placeholder="Search..">
+                                        <button><i class="bi bi-search"></i></button>
+                                    </form>
+                                </div>
+                                <div class="sidebar-container theme-bg-dark-one sidebar-category">
+                                    <h4 class="sidebar-title">Category</h4>
+                                    <ul class="style-none">
+                                        <li><a href="#">Digital <span>(3)</span></a></li>
+                                        <li><a href="#">Marketing <span>(4)</span></a></li>
+                                        <li><a href="#">Consultation <span>(8)</span></a></li>
+                                        <li><a href="#">Payments <span>(5)</span></a></li>
+                                        <li><a href="#">Banking <span>(7)</span></a></li>
+                                    </ul>
+                                </div>
+
+                                <div class="sidebar-container theme-bg-dark-one blog-recent-news">
+                                    <h4 class="sidebar-title">Recent News</h4>
+                                    <article class="recent-news">
+                                        <div class="post-data">
+                                            <div class="date">09 Feb 2025</div>
+                                            <a href="blog-details" class="blog-title"><h3>It’s easy to Buildup your Business with us</h3></a>
+                                        </div>
+                                    </article>
+                                    <article class="recent-news">
+                                        <div class="post-data">
+                                            <div class="date">17 Aug 2025</div>
+                                            <a href="blog-details" class="blog-title"><h3>Make your life easier with our Retro CRM App</h3></a>
+                                        </div>
+                                    </article>
+                                    <article class="recent-news">
+                                        <div class="post-data">
+                                            <div class="date">06 Dec 2025</div>
+                                            <a href="blog-details" class="blog-title"><h3>Introducing new tools for your design.</h3></a>
+                                        </div>
+                                    </article>
+                                </div>
+
+                                <div class="sidebar-container theme-bg-dark-one blog-keyword">
+                                    <h4 class="sidebar-title">Keywords</h4>
+                                    <ul class="style-none d-flex flex-wrap">
+                                        <li><a href="#">Finance</a></li>
+                                        <li><a href="#">AI</a></li>
+                                        <li><a href="#">Online Banking</a></li>
+                                        <li><a href="#">Technology</a></li>
+                                        <li><a href="#">Branding</a></li>
+                                        <li><a href="#">API</a></li>
+                                        <li><a href="#">Payments</a></li>
+                                        <li><a href="#">Loan</a></li>
+                                    </ul>
+                                </div>
+
+                                <div class="sidebar-container theme-bg-dark-one contact-banner">
+                                    <h5>Any Questions?<br> Let’s talk</h5>
+                                    <a href="#" class="talk-btn tran3s">Let’s Talk</a>
+                                </div>
+                            </div>
+                            <!-- /.sidebar-two -->
+                        </div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<!-- /.blog-details -->
+
+
+
+		<!--
+		=====================================================
+			Footer One
+		=====================================================
+		-->
+		<div class="footer-one version-five">
+			<div class="container">
+				<div class="position-relative">
+					<div class="row">
+						<div class="col-lg-5 me-auto">
+							<div class="footer-intro mb-40 me-lg-5 pe-xxl-4">
+								<h3>Subscribe to our <span>newsletter.</span></h3>
+								<form action="#" class="position-relative">
+									<input type="email" placeholder="Your email address">
+									<button class="tran3s"><img src="assets/images/icon/icon_13.svg" alt="" class="me-auto"></button>
+								</form>
+							</div>
+						</div>
+						<div class="col-lg-2 col-md-4 col-6">
+							<div class="footer-nav mb-30">
+								<ul class="footer-nav-link style-none">
+									<li><a href="about-us-v1-dark">About</a></li>
+									<li><a href="project-v1-dark">Work Gallery</a></li>
+									<li><a href="pricing-dark">Pricing</a></li>
+									<li><a href="blog-v1-dark">Blog</a></li>
+									<li><a href="contact-dark">Contact</a></li>
+								</ul>
+							</div>
+						</div>
+						<div class="col-lg-2 col-md-4 col-6">
+							<div class="footer-nav mb-30">
+								<ul class="footer-nav-link style-none">
+									<li><a href="faq-dark">Faq’s</a></li>
+									<li><a href="faq-dark">Privacy Policy</a></li>
+									<li><a href="faq-dark">Terms</a></li>
+								</ul>
+							</div>
+						</div>
+						<div class="col-lg-3 col-md-4">
+							<div class="footer-contact mb-30 ps-xxl-5">
+								<p class="fw-500">210 Wallent Street, California, Main OC, USA</p>
+								<a href="tel:(+91) 0187 34 377" class="tel fw-bold tran3s">(+91) 0187 34 377</a>
+								<ul class="style-none d-flex align-items-center social-icon">
+									<li><a href="#"><i class="fa-brands fa-facebook"></i></a></li>
+									<li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+									<li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+					
+				</div>
+			</div>
+			<div class="container">
+				<div class="bottom-footer">
+					<div class="d-md-flex align-items-center justify-content-between">
+						<div class="d-flex justify-content-center align-items-center sm-mb-20">
+							<ul class="style-none d-flex justify-content-center">
+								<li><a href="faq-dark">Demo .</a></li>
+								<li><a href="team-dark">Partners .</a></li>
+								<li><a href="blog-v2-dark">Careers</a></li>
+							</ul>
+						</div>
+						<p class="copyright-text text-center m0"><span>@2025 Retro.</span> All Right Reserved</p>
+					</div>
+				</div>
+			</div>
+		</div> <!-- /.footer-one -->
+
+
+
+
+		<button class="scroll-top">
+			<i class="bi bi-arrow-up-short"></i>
+		</button>
+
+
+
+
+		<!-- Optional JavaScript _____________________________  -->
+
+		<!-- jQuery first, then Bootstrap JS -->
+	<?= $this->include('partials/vendor-scripts') ?>
+        <!-- isotop -->
+		<script  src="assets/vendor/isotope.pkgd.min.js"></script>
+
+	</div> <!-- /.main-page-wrapper -->
+</body>
+
+</html>

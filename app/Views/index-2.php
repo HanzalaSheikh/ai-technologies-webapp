@@ -1,0 +1,779 @@
+<?php include 'partials/main.php'; ?>
+
+<?= $this->include('partials/title-meta') ?>
+
+<?= $this->include('partials/head-css') ?>
+
+<body>
+	<div class="main-page-wrapper">
+		<!-- ===================================================
+			Loading Transition
+		==================================================== -->
+		<?php include 'partials/preloader.php'; ?>
+		
+		<!-- 
+		=============================================
+			Theme Main Menu
+		============================================== 
+		-->
+		<header class="theme-main-menu menu-style-two menu-overlay sticky-menu">
+			<div class="inner-content">
+				<div class="top-header position-relative">
+					<div class="d-flex align-items-center justify-content-between">
+						<div class="logo order-lg-0">
+							<a href="index" class="d-flex align-items-center">
+								<img src="assets/images/logo/logo_02.svg" alt="">
+							</a>
+						</div>
+						<!-- logo -->
+						<div class="right-widget ms-auto ms-lg-0 me-3 me-lg-0 order-lg-3">
+							<ul class="d-flex align-items-center style-none">
+								<li class="d-flex align-items-center">
+                                    <a href="login" class="fw-500 login-btn-two">Login</a>
+                                </li>
+								<li class="d-none d-sm-block ms-3">
+                                    <a href="contact" class="fw-bold signup-btn-two">Get A Demo</a>
+                                </li>
+							</ul>
+						</div>
+						<nav class="navbar navbar-expand-lg p0 order-lg-2 ms-lg-5">
+							<button class="navbar-toggler d-block d-lg-none" type="button" data-bs-toggle="collapse"
+								data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+								aria-label="Toggle navigation">
+								<span></span>
+							</button>
+							<div class="collapse navbar-collapse" id="navbarNav">
+								<ul class="navbar-nav align-items-lg-center">
+									<li class="d-block d-lg-none"><div class="logo"><a href="index" class="d-block"><img src="assets/images/logo/logo_02.svg" alt=""></a></div></li>
+									<li class="nav-item dropdown mega-dropdown">
+										<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+											data-bs-auto-close="outside" aria-expanded="false">Home
+										</a>
+										<ul class="dropdown-menu">
+											<li class="pe-3 ps-3">
+												<div class="row gx-3">
+													<div class="col-lg-3">
+														<a href="index" class="home-item w-100">
+															<div class="img-item"><img src="assets/images/menu/home01.jpg" alt="" class="w-100"></div>
+															<span>Sound AI</span>
+														</a>
+													</div>
+													<div class="col-lg-3">
+														<a href="index-2" class="home-item w-100">
+															<div class="img-item"><img src="assets/images/menu/home02.jpg" alt="" class="w-100"></div>
+															<span>Text Generator</span>
+														</a>
+													</div>
+													<div class="col-lg-3">
+														<a href="index-3" class="home-item w-100">
+															<div class="img-item"><img src="assets/images/menu/home03.jpg" alt="" class="w-100"></div>
+															<span>Chatbot AI</span>
+														</a>
+													</div>
+													<div class="col-lg-3">
+														<a href="index-4" class="home-item w-100">
+															<div class="img-item"><img src="assets/images/menu/home04.jpg" alt="" class="w-100"></div>
+															<span>Video AI</span>
+														</a>
+													</div>
+													<div class="col-lg-3">
+														<a href="index-5" class="home-item w-100">
+															<div class="img-item"><img src="assets/images/menu/home05.jpg" alt="" class="w-100"></div>
+															<span>Image AI</span>
+														</a>
+													</div>
+													<div class="col-lg-3">
+														<a href="index-6" class="home-item w-100">
+															<div class="img-item"><img src="assets/images/menu/home06.jpg" alt="" class="w-100"></div>
+															<span>Digital Agency</span>
+														</a>
+													</div>
+													<div class="col-lg-3">
+														<a href="index-7" class="home-item w-100">
+															<div class="img-item"><img src="assets/images/menu/home07.jpg" alt="" class="w-100"></div>
+															<span>Coder Ai</span>
+														</a>
+													</div>
+													<div class="col-lg-3">
+														<a href="index-8" class="home-item w-100">
+															<div class="img-item"><img src="assets/images/menu/home08.jpg" alt="" class="w-100"></div>
+															<span>Fitness AI</span>
+														</a>
+													</div>
+												</div>
+											</li>
+										</ul>
+									</li>
+									<li class="nav-item dropdown mega-dropdown-sm">
+							        	<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">Pages
+										</a>
+						                <ul class="dropdown-menu">
+							                <li class="row gx-1">
+												<div class="col-lg-4">
+													<div class="menu-column">
+														<h6 class="mega-menu-title">Essential</h6>
+														<ul class="style-none mega-dropdown-list">
+															<li><a href="about-us-v1" class="dropdown-item"><span>About Us 1</span></a></li>
+															<li><a href="about-us-v2" class="dropdown-item"><span>About Us 2</span></a></li>
+															<li><a href="service-v1" class="dropdown-item"><span>Service 1</span></a></li>
+															<li><a href="service-v2" class="dropdown-item"><span>Service 2</span></a></li>
+															<li><a href="service-details" class="dropdown-item"><span>Service Details</span></a></li>
+															<li><a href="team" class="dropdown-item"><span>Our Team</span></a></li>
+														</ul>
+													</div> <!--/.menu-column -->
+												</div>
+												<div class="col-lg-4">
+													<div class="menu-column">
+														<h6 class="mega-menu-title">Features</h6>
+														<ul class="style-none mega-dropdown-list">
+															<li><a href="pricing" class="dropdown-item"><span>Pricing</span></a></li>
+															<li><a href="faq" class="dropdown-item"><span>Faq's</span></a></li>
+															<li><a href="testimonials" class="dropdown-item"><span>Testimonial</span></a></li>
+															<li><a href="404" class="dropdown-item"><span>404 Error</span></a></li>
+															<li><a href="login" class="dropdown-item"><span>Login</span></a></li>
+															<li><a href="signup" class="dropdown-item"><span>Signup</span></a></li>
+														</ul>
+													</div> <!--/.menu-column -->
+												</div>
+												<div class="col-lg-4">
+													<div class="menu-column">
+														<h6 class="mega-menu-title">Shop</h6>
+														<ul class="style-none mega-dropdown-list">
+															<li><a href="shop-grid" class="dropdown-item"><span>Shop Grid</span></a></li>
+															<li><a href="shop-details" class="dropdown-item"><span>Shop Details</span></a></li>
+															<li><a href="cart" class="dropdown-item"><span>Cart</span></a></li>
+															<li><a href="checkout" class="dropdown-item"><span>Checkout</span></a></li>
+														</ul>
+													</div> <!--/.menu-column -->
+												</div>
+											</li>
+						                </ul>
+						            </li>
+									<li class="nav-item dropdown">
+										<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+											data-bs-auto-close="outside" aria-expanded="false">Project
+										</a>
+										<ul class="dropdown-menu">
+											<li><a href="project-v1" class="dropdown-item"><span>Project 1</span></a></li>
+											<li><a href="project-v2" class="dropdown-item"><span>Project 2</span></a></li>
+											<li><a href="project-v3" class="dropdown-item"><span>Project 3</span></a></li>
+											<li><a href="project-v4" class="dropdown-item"><span>Project 4</span></a></li>
+											<li><a href="project-v5" class="dropdown-item"><span>Project 5</span></a></li>
+											<li><a href="project-v6" class="dropdown-item"><span>Project 6</span></a></li>
+											<li><a href="project-details" class="dropdown-item"><span>Project Details</span></a></li>
+										</ul>
+									</li>
+									<li class="nav-item dropdown">
+										<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+											data-bs-auto-close="outside" aria-expanded="false">Blog
+										</a>
+										<ul class="dropdown-menu">
+											<li><a href="blog-v1" class="dropdown-item"><span>Blog 3 column</span></a></li>
+											<li><a href="blog-v2" class="dropdown-item"><span>Blog List</span></a></li>
+											<li><a href="blog-details" class="dropdown-item"><span>Blog Details</span></a></li>
+										</ul>
+									</li>
+									<li class="nav-item">
+										<a class="nav-link" href="contact">Contact</a>
+									</li>
+									<li class="d-sm-none ps-3 pe-3 mt-20">
+										<a href="contact" class="fw-bold text-center w-100 signup-btn-two">Get A Demo</a>
+									</li>
+								</ul>
+							</div>
+						</nav>
+					</div>
+				</div> <!--/.top-header-->
+			</div> <!-- /.inner-content -->
+		</header> 
+		<!-- /.theme-main-menu -->
+
+
+
+		<!-- 
+		=============================================
+			Hero Banner
+		============================================== 
+		-->
+		<div class="hero-banner-two position-relative z-1 pt-200 lg-pt-150 pb-130 lg-pb-70">
+			<div class="container position-relative">
+				<div class="row">
+					<div class="col-xl-10 col-lg-9 m-auto text-center">
+						<h1 class="hero-heading" data-sal="slide-up" data-sal-duration="900">Write Better & Faster with Text Generator.</h1>
+						<div class="row">
+							<div class="col-xxl-9 col-lg-11 m-auto">
+								<p class="fs-28 mt-25 mb-70 lg-mb-50" data-sal="slide-up" data-sal-duration="900" data-sal-delay="300">Retro AI-powered text editor helps you write, edit, and cite with confidence. Save hours on your next paper.</p>
+							</div>
+						</div>
+                        <form action="#" class="m-auto position-relative"  data-sal="slide-up" data-sal-duration="900" data-sal-delay="400">
+                            <input type="text" placeholder="Tell me what you want today?">
+                            <img src="assets/images/icon/icon_14.svg" alt="" class="icon">
+                            <button class="tran3s"><img src="assets/images/icon/icon_15.svg" alt="" class="m-auto"></button>
+                        </form>
+						<div class="d-flex align-items-center mt-10" data-sal="slide-up" data-sal-duration="900" data-sal-delay="500">
+							<div class="d-flex w-100 align-items-center justify-content-center">
+								<img src="assets/images/assets/screen_07.png" alt="">
+								<div class="ms-2"><span class="fw-500">100k rating</span> (4.7 Rating)</div>
+							</div>
+						</div>
+						<!-- /.card-bg -->
+					</div>
+				</div>
+			</div>
+            <div class="partner-logo pt-120 lg-pt-70">
+                <div class="container">
+                    <p class="font-poppins fw-500 fs-24 text-center">Over 20+ million users rely on Retro to collaborate & get work done</p>
+    
+                    <div class="partner-logo-one pt-30">
+                        <div class="item"><img src="assets/images/logo/p_logo_01.png" alt="" class="m-auto"></div>
+                        <div class="item"><img src="assets/images/logo/p_logo_02.png" alt="" class="m-auto"></div>
+                        <div class="item"><img src="assets/images/logo/p_logo_03.png" alt="" class="m-auto"></div>
+                        <div class="item"><img src="assets/images/logo/p_logo_04.png" alt="" class="m-auto"></div>
+                        <div class="item"><img src="assets/images/logo/p_logo_05.png" alt="" class="m-auto"></div>
+                        <div class="item"><img src="assets/images/logo/p_logo_06.png" alt="" class="m-auto"></div>
+                        <div class="item"><img src="assets/images/logo/p_logo_03.png" alt="" class="m-auto"></div>
+                    </div>
+                </div>
+            </div>
+            <!-- /.partner-logo -->
+
+            <img src="assets/images/assets/screen_08.svg" alt="" class="shapes shape_01" data-sal="slide-right" data-sal-duration="800">
+            <img src="assets/images/assets/screen_09.svg" alt="" class="shapes shape_02" data-sal="slide-left" data-sal-duration="800">
+		</div>
+		<!-- /.hero-banner-two -->
+
+
+
+
+		<!--
+		=====================================================
+			BLock Feature Four
+		=====================================================
+		-->
+		<div class="block-feature-four">
+			<div class="container">
+				<div class="bg-wrapper position-relative z-1">
+					<div class="row gx-lg-0">
+						<div class="col-lg-3 col-md-6 d-flex">
+							<div class="card-style-two w-100 md-mb-20" style="background: #7E2FFF;">
+								<div class="icon"><img src="assets/images/icon/icon_16.svg" alt=""></div>
+								<h5 class="text-white">Write Faster with our AI Co-Pilot.</h5>
+								<a href="service-details" class="check-out-btn d-flex align-items-center justify-content-between">
+									<span class="text-white">Check Out</span>
+									<div class="round-icon rounded-circle"><i class="bi bi-chevron-right"></i></div>
+								</a>
+							</div>
+							<!-- /.card-style-two -->
+						</div>
+						<div class="col-lg-3 col-md-6 d-flex">
+							<div class="card-style-two w-100 md-mb-20 child-two" style="background: #CBACFF;">
+								<div class="icon"><img src="assets/images/icon/icon_17.svg" alt=""></div>
+								<h5>Command by Text & images together.</h5>
+								<a href="service-details" class="check-out-btn d-flex align-items-center justify-content-between">
+									<span>Check Out</span>
+									<div class="round-icon rounded-circle"><i class="bi bi-chevron-right"></i></div>
+								</a>
+							</div>
+							<!-- /.card-style-two -->
+						</div>
+						<div class="col-lg-3 col-md-6 d-flex">
+							<div class="card-style-two w-100 md-mb-20 child-three" style="background: #E3D2FF;">
+								<div class="icon"><img src="assets/images/icon/icon_18.svg" alt=""></div>
+								<h5>Research Any topic And subject.</h5>
+								<a href="service-details" class="check-out-btn d-flex align-items-center justify-content-between">
+									<span>Check Out</span>
+									<div class="round-icon rounded-circle"><i class="bi bi-chevron-right"></i></div>
+								</a>
+							</div>
+							<!-- /.card-style-two -->
+						</div>
+						<div class="col-lg-3 col-md-6 d-flex">
+							<div class="card-style-two w-100 md-mb-20" style="background: #EBDFFF;">
+								<div class="icon"><img src="assets/images/icon/icon_19.svg" alt=""></div>
+								<h5>Real-Time Bing Search Integration.</h5>
+								<a href="service-details" class="check-out-btn d-flex align-items-center justify-content-between">
+									<span>Check Out</span>
+									<div class="round-icon rounded-circle"><i class="bi bi-chevron-right"></i></div>
+								</a>
+							</div>
+							<!-- /.card-style-two -->
+						</div>
+					</div>
+				</div>
+				<!-- /.bg-wrapper -->
+			</div>
+		</div>
+		<!-- /.block-feature-four -->
+
+
+
+		<!--
+		=====================================================
+			Feedback Section Two
+		=====================================================
+		-->
+		<div class="feedback-section-two mt-70 md-mt-50 mb-80 md-mb-50">
+			<div class="container">
+				<div class="bg-wrapper d-flex flex-wrap align-items-center">
+					<img src="assets/images/media/img_01.jpg" alt="" class="rounded-circle ceo-img">
+					<div class="speech-wrapper">
+						<blockquote>“For team collaboration, Retro AI is a must-have AI tool with superior web browsing features.”</blockquote>
+						<div class="d-flex justify-content-between align-items-center">
+							<h6 class="name">James Bond. <span>CEO & Head of Retro AI</span></h6>
+							<div class="icon d-flex align-items-center justify-content-center rounded-circle"><img src="assets/images/icon/icon_20.svg" alt=""></div>
+						</div>
+					</div>
+					<!-- /.speech-wrapper -->
+				</div>
+				<!-- /.bg-wrapper -->
+			</div>
+			<!-- /.container -->
+		</div>
+		<!-- /.feedback-section-two -->
+
+
+
+		<!--
+		=====================================================
+			Counter Block One
+		=====================================================
+		-->
+		<div class="container">
+			<div class="row justify-content-center">
+				<div class="col-md-4 col-6">
+					<div class="counter-box-one mt-30" data-sal="slide-up" data-sal-duration="800">
+						<div class="d-inline-block">
+							<div class="main-count font-poppins"><span class="counter">1,200</span>+</div>
+							<p>Faster Server Speed</p>
+						</div>
+					</div>
+					<!-- /.counter-box-one -->
+				</div>
+				<div class="col-md-4 col-6">
+					<div class="counter-box-one text-end text-md-center mt-30" data-sal="slide-up" data-sal-duration="800" data-sal-delay="100">
+						<div class="d-inline-block">
+							<div class="main-count font-poppins"><span class="counter">3.2</span>X</div>
+							<p>Smooth Integration</p>
+						</div>
+					</div>
+					<!-- /.counter-box-one -->
+				</div>
+				<div class="col-md-4">
+					<div class="counter-box-one text-center text-md-end mt-30" data-sal="slide-up" data-sal-duration="800" data-sal-delay="100">
+						<div class="d-inline-block">
+							<div class="main-count font-poppins"><span class="counter">800</span>%</div>
+							<p>Membership Sale</p>
+						</div>
+					</div>
+					<!-- /.counter-box-one -->
+				</div>
+			</div>
+		</div>
+
+
+		<!--
+		=====================================================
+			BLock Feature Five
+		=====================================================
+		-->
+		<div class="block-feature-five mt-100 lg-mt-80">
+			<div class="container">
+				<div class="feature-tab">
+                    <nav class="filter-nav" data-sal="slide-up" data-sal-duration="800">
+                        <div class="nav nav-tabs align-items-center justify-content-center justify-content-lg-between border-0" role="tablist">
+                            <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#construct" type="button" role="tab" aria-controls="construct" aria-selected="true">
+                                <img src="assets/images/icon/icon_21.svg" alt="" class="shapes icon">
+                                <img src="assets/images/icon/icon_21_w.svg" alt="" class="shapes icon icon_w">
+                                AI Co-Pilot
+                            </button>
+                            <button class="nav-link" data-bs-toggle="tab" data-bs-target="#quality" type="button" role="tab" aria-controls="quality" aria-selected="false">
+                                <img src="assets/images/icon/icon_22.svg" alt="" class="shapes icon">
+                                <img src="assets/images/icon/icon_22_w.svg" alt="" class="shapes icon icon_w">
+                                Improve Quality
+                            </button>
+                            <button class="nav-link" data-bs-toggle="tab" data-bs-target="#alternative" type="button" role="tab" aria-controls="alternative" aria-selected="false">
+                                <img src="assets/images/icon/icon_23.svg" alt="" class="shapes icon">
+                                <img src="assets/images/icon/icon_23_w.svg" alt="" class="shapes icon icon_w">
+                                Split Sentences
+                            </button>
+                            <button class="nav-link" data-bs-toggle="tab" data-bs-target="#enrich" type="button" role="tab" aria-controls="enrich" aria-selected="false">
+                                <img src="assets/images/icon/icon_24.svg" alt="" class="shapes icon">
+                                <img src="assets/images/icon/icon_24_w.svg" alt="" class="shapes icon icon_w">
+                                Sentence Re-construct
+                            </button>
+                        </div>
+                    </nav>
+                    <div class="mt-35" data-sal="slide-up" data-sal-duration="800" data-sal-delay="100">
+                        <div class="tab-content">
+                            <div class="tab-pane fade show active" id="construct" role="tabpanel" tabindex="0">
+                                <img src="assets/images/assets/screen_10.png" alt="" class="w-100">
+                            </div>
+                            <div class="tab-pane fade" id="quality" role="tabpanel" tabindex="0">
+                                <img src="assets/images/assets/screen_10.png" alt="" class="w-100">
+                            </div>
+                            <div class="tab-pane fade" id="alternative" role="tabpanel" tabindex="0">
+                                <img src="assets/images/assets/screen_10.png" alt="" class="w-100">
+                            </div>
+                            <div class="tab-pane fade" id="enrich" role="tabpanel" tabindex="0">
+                                <img src="assets/images/assets/screen_10.png" alt="" class="w-100">
+                            </div>
+                        </div>
+                        <!-- /.tab-content -->
+                        
+                    </div>
+                </div>
+                <!-- /.feature-tab -->
+			</div>
+		</div>
+		<!-- /.block-feature-five -->
+
+
+		<!--
+		=====================================================
+			BLock Feature Six
+		=====================================================
+		-->
+		<div class="block-feature-six mt-110 lg-mt-80">
+			<div class="container">
+                <div class="row">
+                    <div class="col-xl-11 m-auto">
+						<img src="assets/images/assets/screen_11.png" alt="" class="m-auto" data-sal="slide-up" data-sal-duration="800">
+                        <div class="title-one text-center mt-30" data-sal="slide-up" data-sal-duration="800" data-sal-delay="100">
+							<h2 class="fw-500">Top Reason for 8,000,000+ Clients Love using our AI</h2>
+						</div>
+						<!-- /.title-one -->
+                    </div>
+                </div>
+
+
+				<div class="pt-60 lg-pt-20">
+					<div class="row">
+						<div class="col-lg-7 d-flex" data-sal="slide-right" data-sal-duration="800">
+							<div class="feature-block bg-default w-100 mt-30 pb-0 md-pb-20">
+								<h3>Image search for Better Engagement</h3>
+								<div class="row">
+									<div class="col-xxl-10 col-xl-11">
+										<p class="fs-24">Efficiently monitor project progress, ensuring timelines, resource allocation, </p>
+									</div>
+								</div>
+								<img src="assets/images/assets/screen_12.png" alt="" class="w-100 mt-30">
+							</div>
+							<!-- /.feature-block -->
+						</div>
+						<div class="col-lg-5 d-flex" data-sal="slide-left" data-sal-duration="800">
+							<div class="feature-block bg-default w-100 mt-30 ms-xxl-4">
+								<h3>AI Pilot Magic</h3>
+								<div class="row">
+									<div class="col-12">
+										<p class="fs-24 text-dark">Efficiently monitor project progress, ensuring timelines, resource allocation</p>
+									</div>
+								</div>
+								<img src="assets/images/assets/screen_13.png" alt="" class="w-100 mt-30">
+							</div>
+							<!-- /.feature-block -->
+						</div>
+						<div class="col-12 d-flex" data-sal="slide-up" data-sal-duration="800">
+							<div class="feature-block bg-two w-100 mt-50 lg-mt-30">
+								<div class="row gx-0">
+									<div class="col-lg-6">
+										<h3 class="text-white">Write Anything you need done, Retro can do</h3>
+										<p class="fs-24 pb-50 text-white">Whatever you need done, Retro AI can do it efficiently, offering smart, reliable, and tailored solutions to your challenges.</p>
+										<a href="#" class="btn-three">Get Started</a>
+									</div>
+									<div class="col-lg-6">
+										<img src="assets/images/assets/screen_14.png" alt="" class="w-100 md-mt-30">
+									</div>
+								</div>
+							</div>
+							<!-- /.feature-block -->
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<!-- /.block-feature-six -->
+
+
+
+
+		<!--
+		=====================================================
+			App Integration
+		=====================================================
+		-->
+		<div class="app-integration-one position-relative z-1 pt-150 lg-pt-80 pb-150 lg-pb-80">
+			<div class="container">
+				<div class="row">
+                    <div class="col-xl-11 m-auto">
+                        <div class="title-one text-center mb-95 lg-mb-40">
+							<div class="upper-title mb-10">INTEGRATION</div>
+                            <h2 class="fw-500">Retro integrates tools, services, simplifying workflow.</h2>
+                        </div>
+                    </div>
+                </div>
+			</div>
+
+			<div class="logo-wrapper">
+				<div class="partner-logo-two">
+					<div class="item">
+						<div class="logo-box d-flex align-items-center justify-content-center"><img src="assets/images/logo/p_logo_07.png" alt=""></div>
+					</div>
+					<div class="item">
+						<div class="logo-box d-flex align-items-center justify-content-center"><img src="assets/images/logo/p_logo_08.png" alt=""></div>
+					</div>
+					<div class="item">
+						<div class="logo-box d-flex align-items-center justify-content-center"><img src="assets/images/logo/p_logo_09.png" alt=""></div>
+					</div>
+					<div class="item">
+						<div class="logo-box d-flex align-items-center justify-content-center"><img src="assets/images/logo/p_logo_10.png" alt=""></div>
+					</div>
+					<div class="item">
+						<div class="logo-box d-flex align-items-center justify-content-center"><img src="assets/images/logo/p_logo_11.png" alt=""></div>
+					</div>
+					<div class="item">
+						<div class="logo-box d-flex align-items-center justify-content-center"><img src="assets/images/logo/p_logo_12.png" alt=""></div>
+					</div>
+					<div class="item">
+						<div class="logo-box d-flex align-items-center justify-content-center"><img src="assets/images/logo/p_logo_13.png" alt=""></div>
+					</div>
+					<div class="item">
+						<div class="logo-box d-flex align-items-center justify-content-center"><img src="assets/images/logo/p_logo_14.png" alt=""></div>
+					</div>
+					<div class="item">
+						<div class="logo-box d-flex align-items-center justify-content-center"><img src="assets/images/logo/p_logo_10.png" alt=""></div>
+					</div>
+				</div>
+				<!-- /.partner-logo-two -->
+			</div>
+
+			<div class="text-center mt-75 lg-mt-40">
+				<p class="fs-28 fw-500 mb-25">Connect more than 6000+ tools</p>
+				<a href="#" class="btn-four">Explore All</a>
+			</div>
+		</div>
+		<!-- /.app-integration-one -->
+
+
+
+		<!--
+		=====================================================
+			Feedback Section Three
+		=====================================================
+		-->
+		<div class="feedback-section-three mb-150 lg-mb-80">
+			<div class="container">
+				<div class="bg-wrapper">
+					<div class="title-one text-center mb-20" data-sal="slide-up" data-sal-duration="900">
+						<h2 class="fw-500">Join 3 million writers</h2>
+					</div>
+					<p class="fs-24 fw-500 text-center" data-sal="slide-up" data-sal-duration="900" data-sal-delay="100">Retro is rating 4.9/5 with over 3000+ reviews online.</p>
+
+					<div class="position-relative z-1 card-wrapper" data-sal="slide-up" data-sal-duration="900" data-sal-delay="200">
+						<img src="assets/images/assets/screen_15.png" alt="" class="m-auto">
+					</div>
+				</div>
+			</div>
+			<!-- /.container -->
+		</div>
+		<!-- /.feedback-section-three -->
+
+
+
+		<!--
+		=====================================================
+			FAQ Section One
+		=====================================================
+		-->
+		<div class="faq-section-one mb-70">
+			<div class="container">
+				<div class="title-one text-center mb-60 md-mb-40" data-sal="slide-up" data-sal-duration="900">
+					<h2>Questions & Answers</h2>
+				</div>
+				<!-- /.title-one -->
+
+				<div class="row">
+					<div class="col-xxl-9 m-auto" data-sal="slide-up" data-sal-duration="900">
+						<div class="accordion accordion-style-one version-two" id="accordionOne">
+							<div class="accordion-item">
+								<h2 class="accordion-header">
+									<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+										What is web hosting?
+									</button>
+								  </h2>
+								  <div id="collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionOne">
+									<div class="accordion-body">
+										<p class="fs-22">It only takes 5 minutes. Set-up is smooth & simple, with fully customisable filter to the right one. Quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. </p>
+									</div>
+								  </div>
+							</div>
+							<div class="accordion-item">
+								<h2 class="accordion-header">
+									<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+										How do you weigh different criteria in your process?
+									</button>
+								</h2>
+								<div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionOne">
+									<div class="accordion-body">
+										<p class="fs-22">It only takes 5 minutes. Set-up is smooth & simple, with fully customisable filter to the right one. Quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+									</div>
+								</div>
+							</div>
+							<div class="accordion-item">
+								<h2 class="accordion-header">
+									<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="true" aria-controls="collapseThree">
+										What can I use to build my website?
+									</button>
+								</h2>
+								<div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionOne">
+									<div class="accordion-body">
+										<p class="fs-22">It only takes 5 minutes. Set-up is smooth & simple, with fully customisable filter to the right one. Quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+									</div>
+								</div>
+							</div>
+							<div class="accordion-item">
+								<h2 class="accordion-header">
+									<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="true" aria-controls="collapseFour">
+										I have running plan, How can I change it?
+									</button>
+								</h2>
+								<div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionOne">
+									<div class="accordion-body">
+										<p class="fs-22">It only takes 5 minutes. Set-up is smooth & simple, with fully customisable filter to the right one. Quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+									</div>
+								</div>
+							</div>
+							<div class="accordion-item">
+								<h2 class="accordion-header">
+									<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="true" aria-controls="collapseFive">
+										How can I accept credit cards online?
+									</button>
+								</h2>
+								<div id="collapseFive" class="accordion-collapse collapse" data-bs-parent="#accordionOne">
+									<div class="accordion-body">
+										<p class="fs-22">It only takes 5 minutes. Set-up is smooth & simple, with fully customisable filter to the right one. Quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+
+
+
+		<!--
+		=====================================================
+			Fancy Banner Two
+		=====================================================
+		-->
+		<div class="fancy-banner-two">
+			<div class="container">
+				<div class="bg-wrapper position-relative z-1 text-center ps-3 pe-3 pt-85 lg-pt-60 pb-95 lg-pb-60">
+					<div class="row">
+						<div class="col-lg-9 m-auto" data-sal="slide-up" data-sal-duration="900">
+							<h2>Faster solutions. Improved outcomes assured.</h2>
+						</div>
+					</div>
+					<p class="fs-28 text-white" data-sal="slide-up" data-sal-duration="900" data-sal-delay="100">Explore how retro enhances AI performance for top companies</p>
+					<ul class="style-none d-flex flex-wrap justify-content-center mt-40">
+						<li data-sal="slide-right" data-sal-duration="900" data-sal-delay="200"><a href="#" class="btn-five mt-10 me-2 ms-2">Start Free Trial</a></li>
+						<li data-sal="slide-left" data-sal-duration="900" data-sal-delay="200"><a href="#" class="btn-six mt-10 ms-2 me-2">Get A Demo</a></li>
+					</ul>
+				</div>
+				<!-- /.bg-wrapper -->
+			</div>
+		</div>
+		<!-- /.fancy-banner-two -->
+
+
+
+		<!--
+		=====================================================
+			Footer One
+		=====================================================
+		-->
+		<div class="footer-one version-two">
+			<div class="container">
+				<div class="position-relative">
+					<div class="row">
+						<div class="col-lg-5 me-auto">
+							<div class="footer-intro mb-40 me-lg-5 pe-xxl-4">
+								<h3>Subscribe to our <span>newsletter.</span></h3>
+								<form action="#" class="position-relative">
+									<input type="email" placeholder="Your email address">
+									<button class="tran3s"><img src="assets/images/icon/icon_25.svg" alt="" class="me-auto"></button>
+								</form>
+							</div>
+						</div>
+						<div class="col-lg-2 col-md-4 col-6">
+							<div class="footer-nav mb-30">
+								<ul class="footer-nav-link style-none">
+									<li><a href="about-us-v1">About</a></li>
+									<li><a href="project-v1">Work Gallery</a></li>
+									<li><a href="pricing">Pricing</a></li>
+									<li><a href="blog-v1">Blog</a></li>
+									<li><a href="contact">Contact</a></li>
+								</ul>
+							</div>
+						</div>
+						<div class="col-lg-2 col-md-4 col-6">
+							<div class="footer-nav mb-30">
+								<ul class="footer-nav-link style-none">
+									<li><a href="faq">Faq’s</a></li>
+									<li><a href="faq">Privacy Policy</a></li>
+									<li><a href="faq">Terms</a></li>
+								</ul>
+							</div>
+						</div>
+						<div class="col-lg-3 col-md-4">
+							<div class="footer-contact mb-30 ps-xxl-5">
+								<p class="fw-500">210 Wallent Street, California, Main OC, USA</p>
+								<a href="tel:(+91) 0187 34 377" class="tel fw-bold tran3s">(+91) 0187 34 377</a>
+								<ul class="style-none d-flex align-items-center social-icon">
+									<li><a href="#"><i class="fa-brands fa-facebook"></i></a></li>
+									<li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+									<li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+					
+				</div>
+			</div>
+			<div class="container">
+				<div class="bottom-footer">
+					<div class="d-md-flex align-items-center justify-content-between">
+						<div class="d-flex justify-content-center align-items-center sm-mb-20">
+							<ul class="style-none d-flex justify-content-center">
+								<li><a href="faq">Demo .</a></li>
+								<li><a href="team">Partners .</a></li>
+								<li><a href="blog-v2">Careers</a></li>
+							</ul>
+						</div>
+						<p class="copyright-text text-center m0"><span>@2025 Retro.</span> All Right Reserved</p>
+					</div>
+				</div>
+			</div>
+		</div> <!-- /.footer-one -->
+
+
+
+
+		<button class="scroll-top">
+			<i class="bi bi-arrow-up-short"></i>
+		</button>
+
+
+
+
+		<!-- Optional JavaScript _____________________________  -->
+
+		<!-- jQuery first, then Bootstrap JS -->
+	<?= $this->include('partials/vendor-scripts') ?>
+
+	</div> <!-- /.main-page-wrapper -->
+</body>
+
+</html>
